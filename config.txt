@@ -1,0 +1,17 @@
+# config
+WIDTH=20
+HEIGHT=15
+
+# entry and exit: x,y
+ENTRY=0,0
+EXIT=19,14
+
+# output
+OUTPUT_FILE=output_maze.txt
+
+# perfect
+PERFECT=True
+
+# optional
+SEED=42
+ROUND=ALL
